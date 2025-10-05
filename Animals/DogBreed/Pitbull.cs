@@ -15,7 +15,7 @@ namespace TheZoo.Animals.DogBreed
         public Pitbull(string name = "King", string gender = "Unknown", int age = 1,
                   double heightInCM = 1, double weightInKG = 1.0, bool isHungry = true, bool isEndangered = false,
                   string breed = "Pitbull", string favoriteToy = "Ball", bool isServiceDog = false, bool isProtective = true)
-                  : base(name, gender, age, heightInCM, weightInKG, isHungry, isEndangered,breed, favoriteToy, isServiceDog)
+                  : base(name, gender, age, heightInCM, weightInKG, isHungry, isEndangered, breed, favoriteToy, isServiceDog)
         {
             IsProtective = isProtective;
         }

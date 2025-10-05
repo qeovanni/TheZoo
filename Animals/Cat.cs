@@ -14,8 +14,8 @@ namespace TheZoo.Animals
 
         //Constructor
         public Cat(string name = "Luna", string gender = "Unknown", int age = 0, double heightInCM = 0, double weightInKG = 0, bool isHungry =
-                    true, bool isEndangered = false, bool isIndoorCat = false, string favoriteSpot = "Bed") 
-                    : base (name, gender, age, heightInCM, weightInKG, isHungry, isEndangered)
+                    true, bool isEndangered = false, bool isIndoorCat = false, string favoriteSpot = "Bed")
+                    : base(name, gender, age, heightInCM, weightInKG, isHungry, isEndangered)
         {
             IsIndoorCat = isIndoorCat;
             FavoriteSpot = favoriteSpot;
